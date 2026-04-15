@@ -20,6 +20,7 @@ A curated list of brilliantly awesome approaches, articles, and tools for Person
 ## Tools
 
 * [Knowfox](https://knowfox.com) - Personal Knowledge Management tool #opensource #laravel
+* [Save](https://www.savemarkdown.co) - Chrome extension + macOS menu bar app that captures any webpage as clean Markdown into a local, Obsidian-compatible vault. Built-in MCP server exposes the vault to Claude so your AI reads from your saved notes before answering. [GitHub](https://github.com/jswallez/save-markdown)
 
 Photo of white library by Kuma Kum [on Unsplash](https://unsplash.com/photos/SiOJXlWeWc0).
 
